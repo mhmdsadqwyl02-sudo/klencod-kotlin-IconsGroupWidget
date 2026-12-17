@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ويدجت الأيقونات</string>
+
+    <string name="widget_grid_label">مجموعة الأيقونات</string>
+    <string name="widget_grid_desc">شبكة تطبيقات قابلة للتخصيص: الحجم، الموضع، الترتيب والمجلدات.</string>
+    <string name="widget_folder_label">مجلد تطبيقات</string>
+    <string name="widget_folder_desc">مجلد يعرض تطبيقاته في نافذة منبثقة عند الضغط.</string>
+    <string name="empty_hint">اضغط مطولاً على الويدجت ثم «إعدادات الويدجت» لإضافة تطبيقات</string>
+
+    <!-- القائمة الرئيسية (مثل الفيديو) -->
+    <string name="menu_title">مجموعة الأيقونات</string>
+    <string name="add_app">إضافة تطبيق</string>
+    <string name="options">خيارات</string>
+    <string name="adv_move">تحريك متقدم</string>
+    <string name="order">ترتيب وحذف</string>
+    <string name="clear_all">إزالة كل الأيقونات</string>
+    <string name="done">تم</string>
+
+    <!-- الخيارات -->
+    <string name="size">الحجم</string>
+    <string name="columns">عدد الأعمدة</string>
+    <string name="spacing">التباعد</string>
+    <string name="bg_opacity">شفافية الخلفية</string>
+    <string name="show_labels">إظهار أسماء التطبيقات</string>
+
+    <!-- التحريك المتقدم -->
+    <string name="side_direction">اتجاه الجانب</string>
+    <string name="left">اليسار</string>
+    <string name="right">اليمين</string>
+    <string name="top">في الأعلى</string>
+    <string name="bottom">في الأسفل</string>
+
+    <!-- اختيار التطبيقات -->
+    <string name="pick_title">إضافة تطبيق</string>
+    <string name="search">بحث</string>
+    <string name="add_n">إضافة (%1$d)</string>
+    <string name="make_folder">إنشاء مجلد</string>
+    <string name="folder_name">اسم المجلد</string>
+    <string name="folder_default">مجلد</string>
+    <string name="ok">موافق</string>
+    <string name="cancel">إلغاء</string>
+    <string name="empty_folder">لا توجد تطبيقات</string>
+
+    <!-- الشاشة الرئيسية -->
+    <string name="main_title">ويدجت الأيقونات</string>
+    <string name="main_steps">١. اضغط مطولاً على الشاشة الرئيسية ثم «ويدجت».\n٢. اختر «مجموعة الأيقونات» أو «مجلد تطبيقات» وأضفه.\n٣. اختر التطبيقات من شاشة الإعدادات.\n٤. لاحقاً: اضغط مطولاً على الويدجت ثم «إعدادات الويدجت» لتعديل الحجم والموضع والترتيب.</string>
+</resources>

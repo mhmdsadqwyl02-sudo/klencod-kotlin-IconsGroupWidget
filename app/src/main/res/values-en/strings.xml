@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Icons Widget</string>
+
+    <string name="widget_grid_label">Icon group</string>
+    <string name="widget_grid_desc">A customizable app grid: size, position, order and folders.</string>
+    <string name="widget_folder_label">App folder</string>
+    <string name="widget_folder_desc">A folder that shows its apps in a popup when tapped.</string>
+    <string name="empty_hint">Long-press the widget, then \"Widget settings\" to add apps</string>
+
+    <string name="menu_title">Icon group</string>
+    <string name="add_app">Add app</string>
+    <string name="options">Options</string>
+    <string name="adv_move">Advanced move</string>
+    <string name="order">Order &amp; remove</string>
+    <string name="clear_all">Remove all icons</string>
+    <string name="done">Done</string>
+
+    <string name="size">Size</string>
+    <string name="columns">Columns</string>
+    <string name="spacing">Spacing</string>
+    <string name="bg_opacity">Background opacity</string>
+    <string name="show_labels">Show app names</string>
+
+    <string name="side_direction">Side direction</string>
+    <string name="left">Left</string>
+    <string name="right">Right</string>
+    <string name="top">Top</string>
+    <string name="bottom">Bottom</string>
+
+    <string name="pick_title">Add app</string>
+    <string name="search">Search</string>
+    <string name="add_n">Add (%1$d)</string>
+    <string name="make_folder">Create folder</string>
+    <string name="folder_name">Folder name</string>
+    <string name="folder_default">Folder</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="empty_folder">No apps</string>
+
+    <string name="main_title">Icons Widget</string>
+    <string name="main_steps">1. Long-press the home screen, then \"Widgets\".\n2. Pick \"Icon group\" or \"App folder\" and add it.\n3. Choose apps in the settings screen.\n4. Later: long-press the widget, then \"Widget settings\" to change size, position and order.</string>
+</resources>
